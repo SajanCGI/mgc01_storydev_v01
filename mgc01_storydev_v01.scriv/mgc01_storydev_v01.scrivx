@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ScrivenerProject Template="No" Version="2.0" Identifier="6F17D159-2EF0-45B7-92FC-6A9399AD7385" Creator="SCRWIN-3.1.4.0" Device="WINDOWS-G7FRQGU" Modified="2025-08-05 20:31:51 +0530" ModID="99BA4740-E998-42AF-B49B-A423DB5670BE">
+    <Binder>
+        <BinderItem UUID="5210C062-F009-409D-8493-E906B27851FF" Type="DraftFolder" Created="2025-08-05 20:31:51 +0530" Modified="2025-08-05 20:31:51 +0530">
+            <Title>Draft</Title>
+            <MetaData>
+                <IncludeInCompile>Yes</IncludeInCompile>
+            </MetaData>
+            <Children>
+                <BinderItem UUID="A62852C5-BA6F-4848-BB01-49B45CF40A7E" Type="Text" Created="2025-08-05 20:31:51 +0530" Modified="2025-08-05 20:31:51 +0530">
+                    <MetaData>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>0,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+            </Children>
+        </BinderItem>
+        <BinderItem UUID="EF66DDE5-8E43-47E1-8AE8-3BFE59217FEB" Type="ResearchFolder" Created="2025-08-05 20:31:51 +0530" Modified="2025-08-05 20:31:51 +0530">
+            <Title>Research</Title>
+            <MetaData>
+                <IncludeInCompile>Yes</IncludeInCompile>
+            </MetaData>
+        </BinderItem>
+        <BinderItem UUID="4DEF010E-BF8C-4A8E-B88E-39B727A98A38" Type="TrashFolder" Created="2025-08-05 20:31:51 +0530" Modified="2025-08-05 20:31:51 +0530">
+            <Title>Trash</Title>
+            <MetaData>
+                <IncludeInCompile>Yes</IncludeInCompile>
+            </MetaData>
+        </BinderItem>
+    </Binder>
+    <Collections>
+        <Collection Type="Binder" ID="3A1AAB58-F2BA-459B-82CF-DE8ABDE225FE" Color="0.941176 0.937255 0.956863">
+            <Title>Binder</Title>
+        </Collection>
+        <Collection Type="RecentSearch" ID="10501B1B-BD5F-449F-B2DA-095DB5AD0C59" Color="0.901961 0.901961 0.980392">
+            <Title>Search Results</Title>
+            <SearchSettings Operator="Any" Type="All" Scope="All" CompileSetting="All" CaseSensitive="No" IgnoreDiacritics="No"></SearchSettings>
+        </Collection>
+    </Collections>
+    <SectionTypes>
+        <TypeDefinitions>
+            <Type ID="92C17282-2C80-4E04-B8B2-F21AA3E78D22">Heading</Type>
+            <Type ID="223C98CD-5757-47CF-8AB0-3B5B4970ABCD">Sub-Heading</Type>
+            <Type ID="EC669772-955E-4686-BBCC-93B5FA8F0B05">Section</Type>
+        </TypeDefinitions>
+        <LevelTypes>
+            <Folders>
+                <Type>92C17282-2C80-4E04-B8B2-F21AA3E78D22</Type>
+            </Folders>
+            <Containers>
+                <Type>EC669772-955E-4686-BBCC-93B5FA8F0B05</Type>
+            </Containers>
+            <Files>
+                <Type>EC669772-955E-4686-BBCC-93B5FA8F0B05</Type>
+            </Files>
+        </LevelTypes>
+    </SectionTypes>
+    <LabelSettings>
+        <Title>Label</Title>
+        <DefaultLabelID>-1</DefaultLabelID>
+        <Labels>
+            <Label ID="-1">No Label</Label>
+            <Label ID="0" Color="0.993500 0.701213 0.732586">Red</Label>
+            <Label ID="1" Color="0.995422 0.790951 0.652384">Orange</Label>
+            <Label ID="2" Color="0.997726 0.892729 0.652567">Yellow</Label>
+            <Label ID="3" Color="0.715862 0.948714 0.697688">Green</Label>
+            <Label ID="4" Color="0.702312 0.888273 0.974258">Blue</Label>
+            <Label ID="5" Color="0.957565 0.766751 0.999619">Purple</Label>
+        </Labels>
+    </LabelSettings>
+    <StatusSettings>
+        <Title>Status</Title>
+        <DefaultStatusID>-1</DefaultStatusID>
+        <StatusItems>
+            <Status ID="-1">No Status</Status>
+            <Status ID="0">To Do</Status>
+            <Status ID="1">In Progress</Status>
+            <Status ID="2">First Draft</Status>
+            <Status ID="3">Revised Draft</Status>
+            <Status ID="4">Final Draft</Status>
+            <Status ID="5">Done</Status>
+        </StatusItems>
+    </StatusSettings>
+    <ProjectTargets Notify="No">
+        <DraftTarget Type="Words" CountIncludedOnly="Yes" CurrentCompileGroupOnly="No" Deadline="2025-08-05 20:31:51 +0530" IgnoreDeadline="Yes">0</DraftTarget>
+        <SessionTarget Type="Words" CountDraftOnly="No" AllowNegatives="Yes" ResetType="Time" ResetTime="01:00" DeterminedFromDeadline="No" CanWriteOnDeadlineDate="Yes" WritingDays="">0</SessionTarget>
+        <PreviousSession Words="0" Characters="0" Date="2025-08-05 20:31:51 +0530"/>
+    </ProjectTargets>
+    <RecentWritingHistory Date="2025-08-05 00:00:00 +0530">
+        <DraftWordCount>0</DraftWordCount>
+        <DraftCharCount>0</DraftCharCount>
+        <OtherWordCount>0</OtherWordCount>
+        <OtherCharCount>0</OtherCharCount>
+    </RecentWritingHistory>
+    <PrintSettings PaperSize="612.0,792.0" LeftMargin="72.0" RightMargin="72.0" TopMargin="72.0" BottomMargin="72.0" PaperType="na-letter" Orientation="Portrait" ScaleFactor="1.0" HorizontallyCentered="Yes" VerticallyCentered="Yes" Collates="No" PagesAcross="1" PagesDown="1"/>
+</ScrivenerProject>
